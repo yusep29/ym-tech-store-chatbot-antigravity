@@ -1,0 +1,400 @@
+{
+  "store_name": "YM-Tech Store",
+  "products": [
+    {
+      "id": "prod-laptop-01",
+      "name": "AeroBook Pro 14",
+      "category": "Laptop",
+      "price": 12499000,
+      "stock": 8,
+      "variants": [
+        "Silver",
+        "Space Gray"
+      ],
+      "specs": {
+        "Prosesor": "Intel Core Ultra 5 125H",
+        "RAM": "16GB LPDDR5X",
+        "Penyimpanan": "512GB NVMe SSD",
+        "Layar": "14 inci 2.8K OLED 120Hz",
+        "Baterai": "Hingga 14 jam + Fast Charging 65W USB-C",
+        "Berat": "1.25 kg"
+      },
+      "warranty": "Garansi Resmi 2 Tahun (termasuk 1 tahun accidental damage)",
+      "tags": [
+        "laptop",
+        "ultrabook",
+        "kerja",
+        "oled",
+        "ringan",
+        "kuliah",
+        "editing"
+      ],
+      "description": "Laptop ultrabook tipis dan ringan dengan layar OLED tajam 120Hz, cocok untuk profesional, mahasiswa, dan kreator konten."
+    },
+    {
+      "id": "prod-laptop-02",
+      "name": "Vortex Gaming X15",
+      "category": "Laptop",
+      "price": 17999000,
+      "stock": 4,
+      "variants": [
+        "Obsidian Black"
+      ],
+      "specs": {
+        "Prosesor": "AMD Ryzen 7 8845HS",
+        "GPU": "NVIDIA GeForce RTX 4060 8GB",
+        "RAM": "16GB DDR5 (Upgradeable ke 64GB)",
+        "Penyimpanan": "1TB PCIe 4.0 NVMe SSD",
+        "Layar": "15.6 inci FHD IPS 165Hz sRGB 100%",
+        "Pendingin": "Dual-Fan Vapor Chamber"
+      },
+      "warranty": "Garansi Resmi 2 Tahun + Onsite Service",
+      "tags": [
+        "laptop",
+        "gaming",
+        "rtx",
+        "editing",
+        "3d",
+        "render",
+        "ryzen"
+      ],
+      "description": "Laptop gaming bertenaga tinggi dengan RTX 4060 dan layar 165Hz untuk gaming kompetitif, rendering 3D, dan pemrograman berat."
+    },
+    {
+      "id": "prod-audio-01",
+      "name": "SoundPulse ANC Headphones",
+      "category": "Audio",
+      "price": 899000,
+      "stock": 25,
+      "variants": [
+        "Matte Black",
+        "Cream",
+        "Midnight Blue"
+      ],
+      "specs": {
+        "Konektivitas": "Bluetooth 5.3 + Kabel AUX 3.5mm",
+        "Fitur": "Hybrid Active Noise Cancellation (-42dB)",
+        "Baterai": "Hingga 50 jam (ANC off) / 35 jam (ANC on)",
+        "Pengisian": "USB-C Fast Charge (10 menit = 5 jam pakai)",
+        "Driver": "40mm Dynamic Driver"
+      },
+      "warranty": "Garansi Resmi 1 Tahun Tukar Baru",
+      "tags": [
+        "headphone",
+        "headset",
+        "wireless",
+        "bluetooth",
+        "anc",
+        "noise cancelling",
+        "musik"
+      ],
+      "description": "Headphone nirkabel over-ear dengan peredam bising aktif (ANC) dan daya tahan baterai hingga 50 jam, nyaman dipakai seharian."
+    },
+    {
+      "id": "prod-audio-02",
+      "name": "AirPods Mini Buds S2",
+      "category": "Audio",
+      "price": 459000,
+      "stock": 40,
+      "variants": [
+        "Pearl White",
+        "Graphite"
+      ],
+      "specs": {
+        "Konektivitas": "Bluetooth 5.4 Low Latency",
+        "Ketahanan Air": "IPX5 Tahan Keringat & Percikan Air",
+        "Baterai": "7 jam (earbuds) + 28 jam (charging case)",
+        "Mikrofon": "4-Mic ENC untuk panggilan jernih"
+      },
+      "warranty": "Garansi Resmi 1 Tahun",
+      "tags": [
+        "tws",
+        "earbuds",
+        "earphone",
+        "wireless",
+        "olahraga",
+        "musik",
+        "murah"
+      ],
+      "description": "TWS earbuds ringkas dengan audio jernih, mode latensi rendah untuk game, dan sertifikasi tahan percikan air IPX5."
+    },
+    {
+      "id": "prod-phone-01",
+      "name": "Lumina Phone 5G",
+      "category": "Smartphone",
+      "price": 5499000,
+      "stock": 14,
+      "variants": [
+        "Titanium Gray 256GB",
+        "Emerald Green 256GB"
+      ],
+      "specs": {
+        "Chipset": "Snapdragon 7+ Gen 3",
+        "RAM & ROM": "12GB RAM / 256GB UFS 4.0",
+        "Layar": "6.67 inci AMOLED 120Hz",
+        "Kamera": "50MP OIS Sony IMX882 + 8MP Ultrawide",
+        "Baterai": "5500mAh + 80W SuperCharge"
+      },
+      "warranty": "Garansi Resmi Indonesia 1 Tahun",
+      "tags": [
+        "smartphone",
+        "hp",
+        "handphone",
+        "5g",
+        "kamera",
+        "amoled",
+        "android"
+      ],
+      "description": "Smartphone 5G kelas menengah premium dengan kamera OIS tajam, layar AMOLED 120Hz cerah, dan baterai jumbo 5500mAh."
+    },
+    {
+      "id": "prod-acc-01",
+      "name": "KeyCraft K75 Mechanical Keyboard",
+      "category": "Aksesoris",
+      "price": 749000,
+      "stock": 19,
+      "variants": [
+        "Retro Gray (Linear Red Switch)",
+        "Midnight (Tactile Brown Switch)"
+      ],
+      "specs": {
+        "Layout": "75% Compact (84 Tombol)",
+        "Koneksi": "Tri-Mode (USB-C Kabel, Bluetooth 5.1, 2.4GHz Dongle)",
+        "Fitur": "Hot-swappable 5-pin, Gasket Mount, RGB Backlight",
+        "Baterai": "4000mAh",
+        "Kompatibilitas": "Windows, macOS, Linux"
+      },
+      "warranty": "Garansi Resmi 1 Tahun",
+      "tags": [
+        "keyboard",
+        "mechanical",
+        "mekanik",
+        "wireless",
+        "gaming",
+        "coding",
+        "kerja"
+      ],
+      "description": "Keyboard mekanikal 75% dengan struktur gasket mount yang senyap dan empuk, mendukung 3 mode koneksi untuk multi-perangkat."
+    },
+    {
+      "id": "prod-acc-02",
+      "name": "GlidePro Ergonomic Mouse",
+      "category": "Aksesoris",
+      "price": 329000,
+      "stock": 32,
+      "variants": [
+        "Graphite Black",
+        "Mist White"
+      ],
+      "specs": {
+        "Sensor": "Optik Presisi hingga 4000 DPI",
+        "Koneksi": "Bluetooth + 2.4GHz USB Receiver (hingga 3 perangkat)",
+        "Klik": "Silent Micro-Switch (90% lebih senyap)",
+        "Pengisian": "USB-C Rechargeable (tahan hingga 60 hari)"
+      },
+      "warranty": "Garansi Resmi 1 Tahun",
+      "tags": [
+        "mouse",
+        "ergonomis",
+        "wireless",
+        "silent",
+        "kantor",
+        "kerja"
+      ],
+      "description": "Mouse nirkabel ergonomis dengan tombol silent-click yang nyaman untuk bekerja berjam-jam tanpa suara klik mengganggu."
+    },
+    {
+      "id": "prod-acc-03",
+      "name": "VoltHub 65W GaN Charger",
+      "category": "Aksesoris",
+      "price": 279000,
+      "stock": 0,
+      "variants": [
+        "Matte White",
+        "Charcoal"
+      ],
+      "specs": {
+        "Output Maksimal": "65W Power Delivery (PD 3.0 / PPS)",
+        "Port": "2x USB-C + 1x USB-A",
+        "Teknologi": "GaN (Gallium Nitride) ukuran ringkas & minim panas",
+        "Keamanan": "Proteksi Over-Voltage, Over-Current & Short-Circuit"
+      },
+      "warranty": "Garansi Resmi 18 Bulan",
+      "tags": [
+        "charger",
+        "gan",
+        "65w",
+        "fast charging",
+        "usb-c",
+        "adaptor",
+        "laptop"
+      ],
+      "description": "Adaptor charger GaN 65W 3-port berukuran mungil yang sanggup mengisi daya laptop USB-C, smartphone, dan TWS secara bersamaan."
+    },
+    {
+      "id": "prod-work-01",
+      "name": "ClearView 27 4K Monitor",
+      "category": "Perangkat Kerja",
+      "price": 4299000,
+      "stock": 6,
+      "variants": [
+        "Black Adjustable Stand"
+      ],
+      "specs": {
+        "Ukuran & Resolusi": "27 inci 4K UHD (3840x2160) IPS",
+        "Akurasi Warna": "99% sRGB, 95% DCI-P3 (Factory Calibrated)",
+        "Port": "USB-C 65W Display+Charging, 2x HDMI 2.0, DisplayPort 1.4",
+        "Ergonomi": "Height, Tilt, Swivel & Pivot Adjustable"
+      },
+      "warranty": "Garansi Resmi 3 Tahun (Zero Bright Dot)",
+      "tags": [
+        "monitor",
+        "4k",
+        "ips",
+        "desain",
+        "kerja",
+        "usb-c",
+        "layar"
+      ],
+      "description": "Monitor 27 inci 4K IPS dengan port USB-C 65W single-cable untuk tampilan tajam, warna akurat, dan meja kerja lebih rapi."
+    },
+    {
+      "id": "prod-work-02",
+      "name": "StreamCam HD 1080p",
+      "category": "Perangkat Kerja",
+      "price": 599000,
+      "stock": 15,
+      "variants": [
+        "Black"
+      ],
+      "specs": {
+        "Resolusi": "Full HD 1080p 60fps",
+        "Fokus": "Autofocus Cepat + Auto Low-Light Correction",
+        "Mikrofon": "Dual Stereo Mic dengan Noise Reduction",
+        "Fitur Tambahan": "Built-in Privacy Shutter & Tripod Mount"
+      },
+      "warranty": "Garansi Resmi 1 Tahun",
+      "tags": [
+        "webcam",
+        "kamera",
+        "meeting",
+        "zoom",
+        "streaming",
+        "wfh"
+      ],
+      "description": "Webcam Full HD 60fps dengan penutup privasi fisik dan koreksi cahaya otomatis untuk rapat online maupun live streaming."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-shipping-01",
+      "category": "Pengiriman",
+      "question": "Berapa lama estimasi pengiriman dan biaya ongkos kirim (ongkir)?",
+      "answer": "Pesanan yang terkonfirmasi sebelum pukul 15.00 WIB dikirim pada hari yang sama (Senin–Sabtu). Estimasi tiba: Jabodetabek 1–2 hari kerja, Pulau Jawa 2–4 hari kerja, dan Luar Jawa 3–7 hari kerja. Tersedia GRATIS ONGKIR ke seluruh Indonesia untuk pembelanjaan minimal Rp 500.000 melalui kurir reguler (JNE, J&T, SiCepat, AnterAja) serta opsi Instant/Same-Day (GoSend/GrabExpress) untuk area Jabodetabek.",
+      "tags": [
+        "pengiriman",
+        "ongkir",
+        "kurir",
+        "ekspedisi",
+        "kirim",
+        "estimasi",
+        "gratis ongkir",
+        "same day",
+        "instant"
+      ]
+    },
+    {
+      "id": "faq-payment-01",
+      "category": "Pembayaran",
+      "question": "Metode pembayaran dan cicilan apa saja yang tersedia?",
+      "answer": "YM-Tech Store menerima pembayaran melalui Virtual Account (BCA, Mandiri, BNI, BRI), QRIS (GoPay, OVO, DANA, ShopeePay, LinkAja), Kartu Kredit (Visa/Mastercard), serta cicilan 0% tenor 3, 6, dan 12 bulan untuk transaksi minimal Rp 1.000.000 menggunakan kartu kredit bank rekanan atau paylater terdaftar. Layanan COD tersedia untuk wilayah tertentu dengan maksimal transaksi Rp 2.500.000.",
+      "tags": [
+        "pembayaran",
+        "bayar",
+        "qris",
+        "transfer",
+        "virtual account",
+        "va",
+        "cicilan",
+        "kredit",
+        "cod"
+      ]
+    },
+    {
+      "id": "faq-warranty-01",
+      "category": "Garansi",
+      "question": "Bagaimana cara klaim garansi produk?",
+      "answer": "Semua produk di YM-Tech Store bergaransi resmi sesuai keterangan masing-masing produk (1 hingga 3 tahun). Untuk klaim garansi, cukup siapkan nomor invoice/pesanan dan unit produk beserta kelengkapannya, lalu hubungi Customer Service kami atau kunjungi service center resmi merek terkait. Untuk produk berlabel 'Tukar Baru', unit pengganti dikirim maksimal 3 hari kerja setelah verifikasi kerusakan pabrik.",
+      "tags": [
+        "garansi",
+        "klaim",
+        "rusak",
+        "service",
+        "tukar baru",
+        "warranty"
+      ]
+    },
+    {
+      "id": "faq-return-01",
+      "category": "Retur & Pengembalian",
+      "question": "Apa kebijakan retur atau pengembalian barang dan refund?",
+      "answer": "Pelanggan berhak mengajukan retur/penukaran dalam 7 hari kalender sejak barang diterima apabila produk cacat pabrik, salah kirim varian, atau rusak selama pengiriman. Wajib melampirkan video unboxing tanpa jeda dari paket masih tersegel. Dana refund diproses dalam 2–5 hari kerja ke rekening atau saldo asal setelah barang retur diterima dan diverifikasi tim gudang.",
+      "tags": [
+        "retur",
+        "pengembalian",
+        "refund",
+        "komplain",
+        "unboxing",
+        "rusak",
+        "salah kirim",
+        "tukar"
+      ]
+    },
+    {
+      "id": "faq-order-01",
+      "category": "Pesanan",
+      "question": "Bagaimana cara melacak status pengiriman pesanan saya?",
+      "answer": "Nomor resi pengiriman dikirim otomatis melalui email dan WhatsApp terdaftar maksimal 3 jam setelah paket diserahkan ke kurir. Anda dapat memantau pergerakan paket secara langsung melalui halaman Lacak Pesanan atau situs resmi kurir terkait menggunakan nomor resi tersebut.",
+      "tags": [
+        "lacak",
+        "resi",
+        "tracking",
+        "status pesanan",
+        "paket",
+        "sampai mana"
+      ]
+    },
+    {
+      "id": "faq-cs-01",
+      "category": "Layanan Pelanggan",
+      "question": "Kapan jam operasional Customer Service manusia dan bagaimana cara menghubunginya?",
+      "answer": "Chatbot beroperasi 24/7 setiap hari. Untuk bantuan agen Customer Service manusia, layanan tersedia setiap Senin–Sabtu pukul 08.00–21.00 WIB melalui WhatsApp resmi +62 811-9000-2026 atau email support@ymtechstore.id.",
+      "tags": [
+        "cs",
+        "customer service",
+        "admin",
+        "manusia",
+        "kontak",
+        "whatsapp",
+        "email",
+        "jam operasional",
+        "buka"
+      ]
+    },
+    {
+      "id": "faq-promo-01",
+      "category": "Promo",
+      "question": "Apakah produk dijamin original dan apakah ada diskon pembelian bundle?",
+      "answer": "Seluruh produk di YM-Tech Store dijamin 100% original dan tersegel resmi. Pembelian paket bundle (misalnya Laptop + Aksesoris Keyboard/Mouse) mendapatkan potongan otomatis Rp 100.000 pada halaman checkout selama stok tersedia.",
+      "tags": [
+        "original",
+        "asli",
+        "ori",
+        "promo",
+        "diskon",
+        "bundle",
+        "voucher"
+      ]
+    }
+  ]
+}

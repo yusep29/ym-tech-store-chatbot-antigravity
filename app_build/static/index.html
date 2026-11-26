@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YM-Tech Store — Chatbot Customer Support</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- Mobile Backdrop -->
+    <div id="sidebarBackdrop" class="backdrop hidden" aria-hidden="true"></div>
+
+    <!-- Left Sidebar: Store Info & Catalog Quick Access -->
+    <aside id="sidebar" class="sidebar" aria-label="Navigasi Toko dan Katalog">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-logo" aria-hidden="true">NT</div>
+          <div>
+            <h1 id="storeNameTitle" class="brand-name">YM-Tech Store</h1>
+            <p class="brand-sub">AI Customer Support</p>
+          </div>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" aria-label="Tutup sidebar" title="Tutup">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-actions">
+        <button id="newChatSidebarBtn" class="btn btn-primary btn-full">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+          Percakapan Baru
+        </button>
+        <button id="openKbBtn" class="btn btn-secondary btn-full">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+          Kelola Knowledge Base
+        </button>
+      </div>
+
+      <div class="kb-stats-card">
+        <div class="stat-item">
+          <span class="stat-label">Produk</span>
+          <strong id="statProductCount" class="stat-value">0</strong>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-label">FAQ Kebijakan</span>
+          <strong id="statFaqCount" class="stat-value">0</strong>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="section-header">
+          <span>Katalog Cepat</span>
+        </div>
+        <div id="categoryFilterPills" class="category-pills"></div>
+        <div id="sidebarProductList" class="sidebar-product-list"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <span class="kb-badge">
+          <span class="status-dot"></span>
+          Jawaban berbasis Knowledge Base resmi
+        </span>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="chat-main">
+      <header class="chat-header">
+        <div class="chat-header-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" aria-label="Buka menu" title="Menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12h18M3 6h18M3 18h18" />
+            </svg>
+          </button>
+          <div class="assistant-badge">
+            <div class="assistant-avatar" aria-hidden="true">CS</div>
+            <div>
+              <div class="assistant-title-row">
+                <span class="assistant-name">Asisten YM-Tech</span>
+                <span class="online-pill"><span class="status-dot"></span>Online 24/7</span>
+              </div>
+              <p class="assistant-subtitle">Tanya produk, harga, stok, garansi & pengiriman</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="chat-header-right">
+          <button id="headerKbBtn" class="btn btn-ghost btn-sm" title="Kelola Knowledge Base">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+            <span class="hide-sm">Knowledge Base</span>
+          </button>
+          <button id="themeToggleBtn" class="icon-btn" aria-label="Ganti tema" title="Ganti Tema Terang/Gelap">
+            <svg id="themeIconSun" class="hidden" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5" />
+              <path
+                d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </svg>
+            <svg id="themeIconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+          </button>
+          <button id="resetChatBtn" class="icon-btn" aria-label="Mulai ulang percakapan" title="Percakapan Baru">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- Scrollable Conversation Feed -->
+      <section id="chatMessages" class="chat-messages" aria-live="polite"></section>
+
+      <!-- Bottom Prompt Chips & Input Composer -->
+      <footer class="chat-composer-wrapper">
+        <div id="quickPromptsBar" class="quick-prompts" aria-label="Saran pertanyaan cepat">
+          <button class="prompt-chip" data-prompt="Produk apa saja yang tersedia?">Produk tersedia</button>
+          <button class="prompt-chip" data-prompt="Apakah ada headphone wireless di bawah 1 juta?">Headphone &lt; 1
+            juta</button>
+          <button class="prompt-chip" data-prompt="Bagaimana kebijakan pengiriman dan ongkir?">Ongkir &amp;
+            Pengiriman</button>
+          <button class="prompt-chip" data-prompt="Bagaimana kebijakan garansi dan retur?">Garansi &amp; Retur</button>
+          <button class="prompt-chip" data-prompt="Metode pembayaran apa saja yang tersedia?">Pembayaran</button>
+        </div>
+
+        <form id="chatForm" class="chat-composer">
+          <textarea id="chatInput" class="chat-input" rows="1" maxlength="1000"
+            placeholder="Tulis pertanyaan tentang produk, harga, stok, atau kebijakan toko..."
+            aria-label="Ketik pertanyaan Anda"></textarea>
+          <button id="sendBtn" type="submit" class="send-btn" aria-label="Kirim pesan" title="Kirim">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Knowledge Base Manager Modal / Drawer -->
+  <div id="kbModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="kbModalTitle">
+    <div class="modal-panel modal-panel-lg">
+      <div class="modal-header">
+        <div>
+          <h2 id="kbModalTitle">Manajemen Knowledge Base</h2>
+          <p class="modal-subtitle">Tambah, ubah, atau hapus produk dan FAQ. Indeks chatbot diperbarui otomatis.</p>
+        </div>
+        <button id="closeKbModalBtn" class="icon-btn" aria-label="Tutup panel knowledge base">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-tabs-bar">
+        <div class="tabs-group">
+          <button id="tabProductsBtn" class="tab-btn active" data-tab="products">Produk (<span
+              id="tabProdCount">0</span>)</button>
+          <button id="tabFaqsBtn" class="tab-btn" data-tab="faqs">FAQ &amp; Kebijakan (<span
+              id="tabFaqCount">0</span>)</button>
+        </div>
+        <div class="kb-toolbar-right">
+          <input id="kbSearchInput" type="search" class="kb-search-input" placeholder="Cari di knowledge base..." />
+          <button id="addKbItemBtn" class="btn btn-primary btn-sm">+ Tambah Baru</button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <!-- Form Editor (hidden unless creating/editing) -->
+        <div id="kbFormContainer" class="kb-form-container hidden"></div>
+        <!-- List Container -->
+        <div id="kbListContainer" class="kb-list-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <div id="productModal" class="modal-overlay hidden" role="dialog" aria-modal="true"
+    aria-labelledby="productModalTitle">
+    <div class="modal-panel modal-panel-md">
+      <div class="modal-header">
+        <div>
+          <span id="productModalCategory" class="badge"></span>
+          <h2 id="productModalTitle">Detail Produk</h2>
+        </div>
+        <button id="closeProductModalBtn" class="icon-btn" aria-label="Tutup detail produk">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="productModalBody" class="modal-body"></div>
+      <div class="modal-footer">
+        <button id="askAboutProductBtn" class="btn btn-primary">Tanyakan Produk Ini di Chat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/static/js/app.js"></script>
+</body>
+
+</html>
